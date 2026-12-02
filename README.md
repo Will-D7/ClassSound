@@ -18,8 +18,6 @@ No es un sistema de autenticación ni reconoce desconocidos de forma fiable. Fun
 ### Linux / macOS
 
 ```bash
-git clone https://github.com/<TU_USUARIO>/ClassSound.git
-cd ClassSound
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install --upgrade pip
@@ -30,8 +28,6 @@ python -m streamlit run app.py
 ### Windows (PowerShell)
 
 ```powershell
-git clone https://github.com/<TU_USUARIO>/ClassSound.git
-cd ClassSound
 py -3.11 -m venv .venv
 .\.venv\Scripts\Activate.ps1
 python -m pip install --upgrade pip
