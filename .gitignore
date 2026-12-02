@@ -1,0 +1,19 @@
+# Entorno virtual y cachés
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Datos privados (voces de participantes) y artefactos generados
+dataset/
+models/
+resultados/
+*.keras
+*.h5
+
+# Editor / sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
